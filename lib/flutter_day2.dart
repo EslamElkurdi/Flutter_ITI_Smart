@@ -88,7 +88,7 @@ class _StudentCardScreenState extends State<StudentCardScreen> {
                   alignment: Alignment.center,
                   children: [
                     Container(
-                      width: 200,
+                      width: 100,
                       height: 50,
                       // color: Colors.orange,
                       decoration: BoxDecoration(
@@ -135,6 +135,566 @@ class _StudentCardScreenState extends State<StudentCardScreen> {
             ),
           ),
         ),
+      ),
+    );
+  }
+}
+
+class ListAndGridView extends StatelessWidget {
+  const ListAndGridView({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: Text("List and Grid View")),
+
+      body: Column(
+        children: [
+          // SizedBox(
+          //   height: 200,
+          //   child: ListView(
+          //     // reverse: true,
+          //     scrollDirection: Axis.vertical,
+          //     children: [
+          //       ListTile(
+          //         title: Text("Ahmed"),
+          //         subtitle: Text("1111111"),
+          //         trailing: Icon(Icons.call),
+          //         leading: Icon(Icons.person),
+          //       ),
+
+          //       ListTile(
+          //         title: Text("Nour"),
+          //         subtitle: Text("222222222"),
+          //         trailing: Icon(Icons.call),
+          //         leading: Icon(Icons.person),
+          //       ),
+
+          //       ListTile(
+          //         title: Text("Amira"),
+          //         subtitle: Text("333333333"),
+          //         trailing: Icon(Icons.call),
+          //         leading: Icon(Icons.person),
+          //       ),
+          //       ListTile(
+          //         title: Text("Ahmed"),
+          //         subtitle: Text("1111111"),
+          //         trailing: Icon(Icons.call),
+          //         leading: Icon(Icons.person),
+          //       ),
+
+          //       ListTile(
+          //         title: Text("Nour"),
+          //         subtitle: Text("222222222"),
+          //         trailing: Icon(Icons.call),
+          //         leading: Icon(Icons.person),
+          //       ),
+
+          //       ListTile(
+          //         title: Text("Amira"),
+          //         subtitle: Text("333333333"),
+          //         trailing: Icon(Icons.call),
+          //         leading: Icon(Icons.person),
+          //       ),
+
+          //       //           Image.network("https://upload.wikimedia.org/wikipedia/commons/a/a7/Student_m.png", width: 100, height: 100,)
+          //       // ,
+
+          //       //           Image.network("https://upload.wikimedia.org/wikipedia/commons/a/a7/Student_m.png", width: 100, height: 100,)
+          //       // ,
+
+          //       //           Image.network("https://upload.wikimedia.org/wikipedia/commons/a/a7/Student_m.png", width: 100, height: 100,)
+          //       // ,
+
+          //       //           Image.network("https://upload.wikimedia.org/wikipedia/commons/a/a7/Student_m.png", width: 100, height: 100,)
+          //       // ,
+
+          //       //           Image.network("https://upload.wikimedia.org/wikipedia/commons/a/a7/Student_m.png", width: 100, height: 100,)
+          //       // ,
+
+          //       //           Image.network("https://upload.wikimedia.org/wikipedia/commons/a/a7/Student_m.png", width: 100, height: 100,)
+          //       // ,
+
+          //       //           Image.network("https://upload.wikimedia.org/wikipedia/commons/a/a7/Student_m.png", width: 100, height: 100)
+          //       // ,
+          //       //           Image.network("https://upload.wikimedia.org/wikipedia/commons/a/a7/Student_m.png", width: 100, height: 100,)
+          //       // ,
+
+          //       //           Image.network("https://upload.wikimedia.org/wikipedia/commons/a/a7/Student_m.png", width: 100, height: 100,)
+          //       // ,
+
+          //       //           Image.network("https://upload.wikimedia.org/wikipedia/commons/a/a7/Student_m.png", width: 100, height: 100)
+          //       // ,
+          //     ],
+          //   ),
+          // ),
+          // SizedBox(
+          //   height: 200,
+          //   width: 300,
+          //   child: ListView(
+          //     // reverse: true,
+          //     scrollDirection: Axis.horizontal,
+          //     children: [
+          //       SizedBox(
+          //         height: 90,
+          //         width: 300,
+          //         child: ListTile(
+          //           title: Text("Ahmed"),
+          //           subtitle: Text("1111111"),
+          //           trailing: Icon(Icons.call),
+          //           leading: Icon(Icons.person),
+          //         ),
+          //       ),
+
+          //       SizedBox(
+          //         height: 90,
+          //         width: 300,
+          //         child: ListTile(
+          //           title: Text("Ahmed"),
+          //           subtitle: Text("1111111"),
+          //           trailing: Icon(Icons.call),
+          //           leading: Icon(Icons.person),
+          //         ),
+          //       ),
+
+          //       SizedBox(
+          //         height: 90,
+          //         width: 300,
+          //         child: ListTile(
+          //           title: Text("Ahmed"),
+          //           subtitle: Text("1111111"),
+          //           trailing: Icon(Icons.call),
+          //           leading: Icon(Icons.person),
+          //         ),
+          //       ),
+
+          //       SizedBox(
+          //         height: 90,
+          //         width: 300,
+          //         child: ListTile(
+          //           title: Text("Ahmed"),
+          //           subtitle: Text("1111111"),
+          //           trailing: Icon(Icons.call),
+          //           leading: Icon(Icons.person),
+          //         ),
+          //       ),
+
+          //       // ListTile(
+          //       //   title: Text("Nour"),
+          //       //   subtitle: Text("222222222"),
+          //       //   trailing: Icon(Icons.call),
+          //       //   leading: Icon(Icons.person),
+          //       // ),
+
+          //       // ListTile(
+          //       //   title: Text("Amira"),
+          //       //   subtitle: Text("333333333"),
+          //       //   trailing: Icon(Icons.call),
+          //       //   leading: Icon(Icons.person),
+          //       // ),
+          //       //     ListTile(
+          //       //   title: Text("Ahmed"),
+          //       //   subtitle: Text("1111111"),
+          //       //   trailing: Icon(Icons.call),
+          //       //   leading: Icon(Icons.person),
+          //       // ),
+
+          //       // ListTile(
+          //       //   title: Text("Nour"),
+          //       //   subtitle: Text("222222222"),
+          //       //   trailing: Icon(Icons.call),
+          //       //   leading: Icon(Icons.person),
+          //       // ),
+
+          //       // ListTile(
+          //       //   title: Text("Amira"),
+          //       //   subtitle: Text("333333333"),
+          //       //   trailing: Icon(Icons.call),
+          //       //   leading: Icon(Icons.person),
+          //       // ),
+
+          //       //               Image.network("https://upload.wikimedia.org/wikipedia/commons/a/a7/Student_m.png", width: 100, height: 100,)
+          //       // ,
+
+          //       //           Image.network("https://upload.wikimedia.org/wikipedia/commons/a/a7/Student_m.png", width: 100, height: 100,)
+          //       // ,
+
+          //       //           Image.network("https://upload.wikimedia.org/wikipedia/commons/a/a7/Student_m.png", width: 100, height: 100,)
+          //       // ,
+
+          //       //           Image.network("https://upload.wikimedia.org/wikipedia/commons/a/a7/Student_m.png", width: 100, height: 100,)
+          //       // ,
+
+          //       //           Image.network("https://upload.wikimedia.org/wikipedia/commons/a/a7/Student_m.png", width: 100, height: 100,)
+          //       // ,
+
+          //       //           Image.network("https://upload.wikimedia.org/wikipedia/commons/a/a7/Student_m.png", width: 100, height: 100,)
+          //       // ,
+
+          //       //           Image.network("https://upload.wikimedia.org/wikipedia/commons/a/a7/Student_m.png", width: 100, height: 100,)
+          //       // ,
+
+          //       //           Image.network("https://upload.wikimedia.org/wikipedia/commons/a/a7/Student_m.png", width: 100, height: 100)
+          //       // ,
+          //       //           Image.network("https://upload.wikimedia.org/wikipedia/commons/a/a7/Student_m.png", width: 100, height: 100,)
+          //       // ,
+
+          //       //           Image.network("https://upload.wikimedia.org/wikipedia/commons/a/a7/Student_m.png", width: 100, height: 100,)
+          //       // ,
+
+          //       //           Image.network("https://upload.wikimedia.org/wikipedia/commons/a/a7/Student_m.png", width: 100, height: 100)
+          //       // ,
+          //     ],
+          //   ),
+          // ),
+
+          // Grid
+          // SizedBox(
+          //   height: 400,
+          //   width: double.infinity,
+          //   child: GridView.count(
+          //     crossAxisCount: 3,
+          //     children: [
+          //       Image.network(
+          //         "https://upload.wikimedia.org/wikipedia/commons/a/a7/Student_m.png",
+          //         width: 100,
+          //         height: 100,
+          //       ),
+
+          //       Image.network(
+          //         "https://upload.wikimedia.org/wikipedia/commons/a/a7/Student_m.png",
+          //         width: 100,
+          //         height: 100,
+          //       ),
+
+          //       Image.network(
+          //         "https://upload.wikimedia.org/wikipedia/commons/a/a7/Student_m.png",
+          //         width: 100,
+          //         height: 100,
+          //       ),
+
+          //       Image.network(
+          //         "https://upload.wikimedia.org/wikipedia/commons/a/a7/Student_m.png",
+          //         width: 100,
+          //         height: 100,
+          //       ),
+
+          //       Image.network(
+          //         "https://upload.wikimedia.org/wikipedia/commons/a/a7/Student_m.png",
+          //         width: 100,
+          //         height: 100,
+          //       ),
+
+          //       Image.network(
+          //         "https://upload.wikimedia.org/wikipedia/commons/a/a7/Student_m.png",
+          //         width: 100,
+          //         height: 100,
+          //       ),
+
+          //       Image.network(
+          //         "https://upload.wikimedia.org/wikipedia/commons/a/a7/Student_m.png",
+          //         width: 100,
+          //         height: 100,
+          //       ),
+
+          //       Image.network(
+          //         "https://upload.wikimedia.org/wikipedia/commons/a/a7/Student_m.png",
+          //         width: 100,
+          //         height: 100,
+          //       ),
+
+          //       Image.network(
+          //         "https://upload.wikimedia.org/wikipedia/commons/a/a7/Student_m.png",
+          //         width: 100,
+          //         height: 100,
+          //       ),
+          //     ],
+          //   ),
+          // ),
+        ],
+      ),
+    );
+  }
+}
+
+class GridProduct extends StatelessWidget {
+  const GridProduct({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      body: GridView.count(
+        crossAxisCount: 2,
+        children: [
+          Card(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Image.network(
+                  "https://upload.wikimedia.org/wikipedia/commons/4/47/PNG_transparency_demonstration_1.png",
+                  height: 150,
+                  width: 150,
+                ),
+                Padding(
+                  padding: EdgeInsets.symmetric(horizontal: 20),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [Text("Product 1"), Text("Price 100\$")],
+                  ),
+                ),
+              ],
+            ),
+          ),
+
+          Card(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Image.network(
+                  "https://upload.wikimedia.org/wikipedia/commons/4/47/PNG_transparency_demonstration_1.png",
+                  height: 150,
+                  width: 150,
+                ),
+                Padding(
+                  padding: EdgeInsets.symmetric(horizontal: 20),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [Text("Product 1"), Text("Price 100\$")],
+                  ),
+                ),
+              ],
+            ),
+          ),
+
+          Card(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Image.network(
+                  "https://upload.wikimedia.org/wikipedia/commons/4/47/PNG_transparency_demonstration_1.png",
+                  height: 150,
+                  width: 150,
+                ),
+                Padding(
+                  padding: EdgeInsets.symmetric(horizontal: 20),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [Text("Product 1"), Text("Price 100\$")],
+                  ),
+                ),
+              ],
+            ),
+          ),
+
+          Card(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Image.network(
+                  "https://upload.wikimedia.org/wikipedia/commons/4/47/PNG_transparency_demonstration_1.png",
+                  height: 150,
+                  width: 150,
+                ),
+                Padding(
+                  padding: EdgeInsets.symmetric(horizontal: 20),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [Text("Product 1"), Text("Price 100\$")],
+                  ),
+                ),
+              ],
+            ),
+          ),
+
+          Card(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Image.network(
+                  "https://upload.wikimedia.org/wikipedia/commons/4/47/PNG_transparency_demonstration_1.png",
+                  height: 150,
+                  width: 150,
+                ),
+                Padding(
+                  padding: EdgeInsets.symmetric(horizontal: 20),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [Text("Product 1"), Text("Price 100\$")],
+                  ),
+                ),
+              ],
+            ),
+          ),
+
+          Card(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Image.network(
+                  "https://upload.wikimedia.org/wikipedia/commons/4/47/PNG_transparency_demonstration_1.png",
+                  height: 150,
+                  width: 150,
+                ),
+                Padding(
+                  padding: EdgeInsets.symmetric(horizontal: 20),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [Text("Product 1"), Text("Price 100\$")],
+                  ),
+                ),
+              ],
+            ),
+          ),
+
+          Card(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Image.network(
+                  "https://upload.wikimedia.org/wikipedia/commons/4/47/PNG_transparency_demonstration_1.png",
+                  height: 150,
+                  width: 150,
+                ),
+                Padding(
+                  padding: EdgeInsets.symmetric(horizontal: 20),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [Text("Product 1"), Text("Price 100\$")],
+                  ),
+                ),
+              ],
+            ),
+          ),
+
+          Card(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Image.network(
+                  "https://upload.wikimedia.org/wikipedia/commons/4/47/PNG_transparency_demonstration_1.png",
+                  height: 150,
+                  width: 150,
+                ),
+                Padding(
+                  padding: EdgeInsets.symmetric(horizontal: 20),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [Text("Product 1"), Text("Price 100\$")],
+                  ),
+                ),
+              ],
+            ),
+          ),
+
+          Card(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Image.network(
+                  "https://upload.wikimedia.org/wikipedia/commons/4/47/PNG_transparency_demonstration_1.png",
+                  height: 150,
+                  width: 150,
+                ),
+                Padding(
+                  padding: EdgeInsets.symmetric(horizontal: 20),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [Text("Product 1"), Text("Price 100\$")],
+                  ),
+                ),
+              ],
+            ),
+          ),
+
+          Card(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Image.network(
+                  "https://upload.wikimedia.org/wikipedia/commons/4/47/PNG_transparency_demonstration_1.png",
+                  height: 150,
+                  width: 150,
+                ),
+                Padding(
+                  padding: EdgeInsets.symmetric(horizontal: 20),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [Text("Product 1"), Text("Price 100\$")],
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class ListViewBuilder extends StatelessWidget {
+  // const ListViewBuilder({super.key});
+
+  // List<Map<String, dynamic>> contacts = [
+  //   {'name': 'Ahmed', 'phone': '1111111111'},
+
+  //   {'name': 'Mohamed', 'phone': '222222222'},
+
+  //   {'name': 'Eslam', 'phone': '33333333333'},
+
+  //   {'name': 'Nada', 'phone': '88888888888'},
+  // ];
+
+  List<ContactModel> contacts = [
+    ContactModel(name: 'Ahmed', phone: '1111111111'),
+    ContactModel(name: 'Mohamed', phone: '222222222'),
+    ContactModel(name: 'Eslam', phone: '33333333333'),
+    ContactModel(name: 'Nada', phone: '88888888888'),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      body: ListView.builder(
+        itemCount: contacts.length,
+        itemBuilder: (context, index) {
+          return ListTile(
+            title: Text(contacts[index].name),
+            subtitle: Text(contacts[index].phone),
+            trailing: Icon(Icons.call),
+            leading: Icon(Icons.person),
+          );
+        },
+      ),
+    );
+  }
+}
+
+class ContactModel {
+  final String name;
+  final String phone;
+
+  ContactModel({required this.name, required this.phone});
+}
+
+class GridViewBuilder extends StatelessWidget {
+  const GridViewBuilder({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      body: GridView.builder(
+        gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: 3),
+        itemCount: 9,
+        itemBuilder: (context, index) {
+          return Container(
+            decoration: BoxDecoration(
+              border: Border.all(color: Colors.black) 
+            ),
+            child: Center(
+              child: index % 2 == 0 ? Text("X") : Text("O"),
+            ),
+          );
+        },
       ),
     );
   }

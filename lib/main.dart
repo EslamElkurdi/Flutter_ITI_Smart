@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 void main() {
   runApp(MaterialApp(
     debugShowCheckedModeBanner: false,
-    home: StudentCardScreen()));
+    home: GridViewBuilder()));
 }
 
 class MyApp extends StatelessWidget {
