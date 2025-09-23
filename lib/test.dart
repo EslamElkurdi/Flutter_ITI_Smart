@@ -1,6 +1,7 @@
 import 'package:app/day_3/display.dart';
 import 'package:app/day_3/learn.dart';
 import 'package:app/day_3/quote_app/quoteapp.dart';
+import 'package:app/day_4/learn.dart';
 import 'package:flutter/material.dart';
 
 
@@ -10,7 +11,7 @@ class StudentDemoApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: Quoteapp(),
+      home: HomePage(),
     );
   }
 }
