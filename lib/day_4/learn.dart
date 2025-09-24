@@ -168,6 +168,12 @@ class _HomePageState extends State<HomePage> {
     ContactModel(name: "Amira", email: "amira@gmail.com", phone: "04444444444"),
   ];
 
+  // dropdown value
+  String dropdownValue = 'Egypt';
+
+  // selected menu
+  int _selectedMenu = 0;
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -196,17 +202,17 @@ class _HomePageState extends State<HomePage> {
                     return DataRow(
                       cells: [
                         DataCell(Text(contact.name)),
-        
+
                         DataCell(Text(contact.email)),
-        
+
                         DataCell(Text(contact.phone)),
                       ],
                     );
                   }).toList(),
             ),
-        
+
             SizedBox(height: 30),
-        
+
             MaterialButton(
               onPressed: () {
                 log("Material Button");
@@ -214,17 +220,17 @@ class _HomePageState extends State<HomePage> {
               color: Colors.blue,
               child: Text("Press Me", style: TextStyle(color: Colors.white)),
             ),
-        
+
             SizedBox(height: 20),
-        
+
             ElevatedButton(onPressed: () {}, child: Text("Press Me")),
-        
+
             ElevatedButton.icon(
               onPressed: null,
               label: Text("Add Item"),
               icon: Icon(Icons.add),
             ),
-        
+
             ElevatedButton(
               style: ButtonStyle(
                 shape: MaterialStateProperty.all<RoundedRectangleBorder>(
@@ -238,15 +244,15 @@ class _HomePageState extends State<HomePage> {
               onPressed: () {},
               child: Text("Custom Style"),
             ),
-        
+
             FloatingActionButton.extended(
               label: Text("Add Item"),
               icon: Icon(Icons.add),
               onPressed: () {},
             ),
-        
+
             SizedBox(height: 20),
-        
+
             IconButton(
               color: Colors.grey,
               onPressed: () {
@@ -254,15 +260,54 @@ class _HomePageState extends State<HomePage> {
               },
               icon: Icon(Icons.home),
             ),
-        
+
             SizedBox(height: 20),
-        
+
             OutlinedButton.icon(
               onPressed: () {},
               icon: Icon(Icons.add_a_photo),
               label: Text("Add Item"),
             ),
             TextButton(onPressed: () {}, child: Text("Press Me")),
+
+            SizedBox(height: 30),
+
+            DropdownButton<String>(
+              value: dropdownValue,
+              items:
+                  <String>[
+                    'Egypt',
+                    'USA',
+                    'UK',
+                    'Canada',
+                  ].map<DropdownMenuItem<String>>((String value) {
+                    return DropdownMenuItem(child: Text(value), value: value);
+                  }).toList(),
+              onChanged: (value) {
+                setState(() {
+                  dropdownValue = value!;
+                });
+              },
+            ),
+
+            SizedBox(height: 30),
+
+            PopupMenuButton(
+              onSelected: (int value) {
+                setState(() {
+                  _selectedMenu = value;
+                });
+              },
+
+              itemBuilder:
+                  (context) => <PopupMenuEntry<int>>[
+                    PopupMenuItem(value: 1, child: Text("About us")),
+
+                    PopupMenuItem(value: 2, child: Text("Contact us")),
+
+                    PopupMenuItem(value: 3, child: Text("Privacy policy")),
+                  ],
+            ),
           ],
         ),
       ),
