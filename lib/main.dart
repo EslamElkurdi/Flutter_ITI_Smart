@@ -1,9 +1,10 @@
+import 'package:app/day_6/learn.dart';
 import 'package:app/flutter_day2.dart';
 import 'package:app/test.dart';
 import 'package:flutter/material.dart';
 
 void main() {
-  runApp(StudentDemoApp());
+  runApp(NotesApp());
 }
 
 // class MyApp extends StatelessWidget {
